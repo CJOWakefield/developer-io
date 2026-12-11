@@ -22,7 +22,7 @@ A deep learning-based tool for automated land classification using satellite ima
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/satellite-land-classification.git
+git clone https://github.com/CJOWakefield/developer-io.git satellite-land-classification
 cd satellite-land-classification
 
 # Create a virtual environment (recommended)
